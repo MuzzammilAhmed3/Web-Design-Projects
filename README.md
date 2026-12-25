@@ -18,7 +18,7 @@ A collection of mini web projects developed using HTML5 and CSS3.
 ## Features
 
 - Clean and simple design
-- Organized project structure
+- Organized Project structure
 - Multiple HTML and CSS practice projects
 
 ## Author
